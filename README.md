@@ -25,6 +25,8 @@ Before running the 'Start_Prediction_new.m' file, all the above 4 files should b
     line 6 with the full path of libsvm-3.22/matlab folder
     line 2, 4, 8 and 10 can be accordingly updated if users extract PSSM profiles, HMM profiles and spider2 files, otherwise no update of the lines required if files are externally extracted . Note: if PSSM.txt, HMM.txt and spider2 files are to be extracted for the given sequence, then in 'Start_Prediction_new.m' file , uncomment the lines 23, 31 and 39.
 
+
+
 Output files:
 
 Text file, DRPbind_ouput.txt will be saved in DRPBindv2 folder after Start_Prediction_new.m execution
