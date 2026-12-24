@@ -19,6 +19,7 @@ Input files:
     'PSSM.txt' - PSSM profile for the given sequence to be extracted by user using psiblast with nr database
     'HMM.txt' - HMM profile for the given sequence to be extracted by user using hhblits with uniprot20_2016_02 database
     'spider2.hsa2', spider2.hsb2' and 'spider2.spd3' files to be extracted by user using SPIDER2 package available at https://apisz.sparks-lab.org:8443/downloads/Resource/Protein/2_Protein_local_structure_prediction/old_versions/SPIDER2-hse_local.tgz
+    'trans.txt' - Use the ProtT5 fine-tuned on UniRef50 to generate one 1,024-dimensional embedding per residue for the protein sequence
 
 Before running the 'Start_Prediction_new.m' file, all the above 4 files should be placed in the 'DRPBindv2' folder and the 'properties.txt' file in the DRPBindv2 folder must be updated as follow:
 
